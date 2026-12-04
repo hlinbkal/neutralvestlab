@@ -1,21 +1,6 @@
 #include <string>
 #include <vector>
 
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
-}
-
-void factorial_sum() {
-    int acc = 0;
-    int fact = 1;
-    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
-    (void)acc;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -24,14 +9,12 @@ void sum_pair() {
 }
 
 extern "C" int radiant_crescent();
-extern "C" void sable_beacon();
-extern "C" void misty_prism();
+extern "C" void placid_maple();
+extern "C" void quiet_vale();
 
 int main() {
-    collect_triples();
-    factorial_sum();
     sum_pair();
-    sable_beacon();
-    misty_prism();
+    placid_maple();
+    quiet_vale();
     return radiant_crescent();
 }
